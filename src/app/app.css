@@ -1,0 +1,45 @@
+.page-container {
+  padding: 20px;
+}
+
+.page-container h1 {
+  text-align: center;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.map-section {
+  text-align: center;
+}
+
+.world-map {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+}
+
+.test-buttons {
+  margin-top: 16px;
+}
+
+.test-buttons button {
+  margin: 0 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.country-info {
+  border: 1px solid #cccccc;
+  padding: 16px;
+}
+
+@media (max-width: 800px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
