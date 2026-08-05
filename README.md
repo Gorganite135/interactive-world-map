@@ -5,6 +5,10 @@
 
 An interactive Angular application that displays information about countries using data from the World Bank API.
 
+## Screenshot
+
+![Interactive World Map](screenshots/world-map.png)
+
 ## Features
 
 - Interactive SVG world map
