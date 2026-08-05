@@ -1,4 +1,7 @@
 # Interactive World Map
+## Live Demo
+
+[View the Interactive World Map](https://gorganite135.github.io/interactive-world-map/)
 
 An interactive Angular application that displays information about countries using data from the World Bank API.
 
