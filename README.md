@@ -31,4 +31,18 @@ Install the dependencies:
 
 ```bash
 npm install
-## What I Learned While building this project: I strengthened my understanding of Angular components, TypeScript, API integration, and responsive web design. I learned how to connect an interactive SVG map to application logic, retrieve country data from the World Bank API, and display the results dynamically. I also gained experience troubleshooting user-interface behavior, organizing an Angular project, using Git for version control, and deploying an application through GitHub Pages.
+```
+
+Start the development server:
+
+```bash
+ng serve
+```
+
+Open `http://localhost:4200` in your browser.
+
+## What I Learned
+
+While building this project, I strengthened my understanding of Angular components, TypeScript, API integration, and responsive web design. I learned how to connect an interactive SVG map to application logic, retrieve country data from the World Bank API, and display the results dynamically.
+
+I also gained experience troubleshooting user-interface behavior, organizing an Angular project, using Git for version control, and deploying an application through GitHub Pages.
